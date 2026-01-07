@@ -1,0 +1,422 @@
+[
+  {
+    "edge_id": "E000001",
+    "from_node_id": "OBL:DPDP-001",
+    "to_node_id": "EVD:EV-01",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000002",
+    "from_node_id": "OBL:DPDP-002",
+    "to_node_id": "EVD:EV-01",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000003",
+    "from_node_id": "OBL:DPDP-003",
+    "to_node_id": "EVD:EV-02",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000049",
+    "from_node_id": "OBL:DPDP-049",
+    "to_node_id": "EVD:EV-02",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000050",
+    "from_node_id": "OBL:DPDP-050",
+    "to_node_id": "EVD:EV-03",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000051",
+    "from_node_id": "OBL:DPDP-051",
+    "to_node_id": "EVD:EV-03",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000052",
+    "from_node_id": "OBL:DPDP-052",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000053",
+    "from_node_id": "OBL:DPDP-053",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000054",
+    "from_node_id": "OBL:DPDP-054",
+    "to_node_id": "EVD:EV-05",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000055",
+    "from_node_id": "OBL:DPDP-055",
+    "to_node_id": "EVD:EV-14",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000056",
+    "from_node_id": "OBL:DPDP-056",
+    "to_node_id": "EVD:EV-13",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000057",
+    "from_node_id": "OBL:DPDP-057",
+    "to_node_id": "EVD:EV-13",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000058",
+    "from_node_id": "OBL:DPDP-058",
+    "to_node_id": "EVD:EV-15",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000059",
+    "from_node_id": "OBL:DPDP-059",
+    "to_node_id": "EVD:EV-15",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000060",
+    "from_node_id": "OBL:DPDP-060",
+    "to_node_id": "EVD:EV-16",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000061",
+    "from_node_id": "OBL:DPDP-061",
+    "to_node_id": "EVD:EV-17",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000062",
+    "from_node_id": "OBL:DPDP-062",
+    "to_node_id": "EVD:EV-11",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000063",
+    "from_node_id": "OBL:DPDP-063",
+    "to_node_id": "EVD:EV-10",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000064",
+    "from_node_id": "OBL:DPDP-064",
+    "to_node_id": "EVD:EV-11",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000065",
+    "from_node_id": "OBL:DPDP-065",
+    "to_node_id": "EVD:EV-18",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000066",
+    "from_node_id": "OBL:DPDP-066",
+    "to_node_id": "EVD:EV-08",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000067",
+    "from_node_id": "OBL:DPDP-067",
+    "to_node_id": "EVD:EV-08",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000068",
+    "from_node_id": "OBL:DPDP-068",
+    "to_node_id": "EVD:EV-20",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000069",
+    "from_node_id": "OBL:DPDP-069",
+    "to_node_id": "EVD:EV-19",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000070",
+    "from_node_id": "OBL:DPDP-070",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000071",
+    "from_node_id": "OBL:DPDP-071",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000072",
+    "from_node_id": "OBL:DPDP-072",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000073",
+    "from_node_id": "OBL:DPDP-073",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000074",
+    "from_node_id": "OBL:DPDP-074",
+    "to_node_id": "EVD:EV-06",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000075",
+    "from_node_id": "OBL:DPDP-075",
+    "to_node_id": "EVD:EV-09",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000076",
+    "from_node_id": "OBL:DPDP-076",
+    "to_node_id": "EVD:EV-11",
+    "relationship": "REQUIRES_EVIDENCE",
+    "required": true
+  },
+  {
+    "edge_id": "E000077",
+    "from_node_id": "OBL:DPDP-001",
+    "to_node_id": "CIT:DPDP-001",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000078",
+    "from_node_id": "OBL:DPDP-049",
+    "to_node_id": "CIT:DPDP-005",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000079",
+    "from_node_id": "OBL:DPDP-050",
+    "to_node_id": "CIT:DPDP-003",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000080",
+    "from_node_id": "OBL:DPDP-051",
+    "to_node_id": "CIT:DPDP-007",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000081",
+    "from_node_id": "OBL:DPDP-052",
+    "to_node_id": "CIT:DPDP-008",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000082",
+    "from_node_id": "OBL:DPDP-053",
+    "to_node_id": "CIT:DPDP-024",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000083",
+    "from_node_id": "OBL:DPDP-054",
+    "to_node_id": "CIT:DPDP-009",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000084",
+    "from_node_id": "OBL:DPDP-055",
+    "to_node_id": "CIT:DPDP-034",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000085",
+    "from_node_id": "OBL:DPDP-056",
+    "to_node_id": "CIT:DPDP-035",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000086",
+    "from_node_id": "OBL:DPDP-057",
+    "to_node_id": "CIT:DPDP-036",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000087",
+    "from_node_id": "OBL:DPDP-058",
+    "to_node_id": "CIT:DPDP-031",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000088",
+    "from_node_id": "OBL:DPDP-059",
+    "to_node_id": "CIT:DPDP-032",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000089",
+    "from_node_id": "OBL:DPDP-060",
+    "to_node_id": "CIT:DPDP-033",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000090",
+    "from_node_id": "OBL:DPDP-061",
+    "to_node_id": "CIT:DPDP-022",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000091",
+    "from_node_id": "OBL:DPDP-062",
+    "to_node_id": "CIT:DPDP-027",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000092",
+    "from_node_id": "OBL:DPDP-063",
+    "to_node_id": "CIT:DPDP-029",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000093",
+    "from_node_id": "OBL:DPDP-064",
+    "to_node_id": "CIT:DPDP-011",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000094",
+    "from_node_id": "OBL:DPDP-065",
+    "to_node_id": "CIT:DPDP-012",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000095",
+    "from_node_id": "OBL:DPDP-066",
+    "to_node_id": "CIT:DPDP-013",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000096",
+    "from_node_id": "OBL:DPDP-067",
+    "to_node_id": "CIT:DPDP-023",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000097",
+    "from_node_id": "OBL:DPDP-068",
+    "to_node_id": "CIT:DPDP-014",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000098",
+    "from_node_id": "OBL:DPDP-069",
+    "to_node_id": "CIT:DPDP-015",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000099",
+    "from_node_id": "OBL:DPDP-070",
+    "to_node_id": "CIT:DPDP-016",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000100",
+    "from_node_id": "OBL:DPDP-071",
+    "to_node_id": "CIT:DPDP-016",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000101",
+    "from_node_id": "OBL:DPDP-072",
+    "to_node_id": "CIT:DPDP-017",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000102",
+    "from_node_id": "OBL:DPDP-073",
+    "to_node_id": "CIT:DPDP-017",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000103",
+    "from_node_id": "OBL:DPDP-074",
+    "to_node_id": "CIT:DPDP-019",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000104",
+    "from_node_id": "OBL:DPDP-075",
+    "to_node_id": "CIT:DPDP-020",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  },
+  {
+    "edge_id": "E000105",
+    "from_node_id": "OBL:DPDP-076",
+    "to_node_id": "CIT:DPDP-002",
+    "relationship": "SUPPORTED_BY",
+    "citation_required": true
+  }
+]
