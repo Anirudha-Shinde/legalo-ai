@@ -1,0 +1,223 @@
+{
+  "nodes": [
+    {
+      "id": "obligation_1",
+      "type": "obligation",
+      "label": "Consent for Processing",
+      "description": "Obtain explicit consent from data principals before processing personal data",
+      "category": "Consent Management",
+      "section": "Section 6",
+      "subsections": ["6(1)", "6(2)"],
+      "priority": "high",
+      "compliance_deadline": "immediate",
+      "related_articles": ["Section 4", "Section 5"]
+    },
+    {
+      "id": "obligation_2",
+      "type": "obligation",
+      "label": "Purpose Limitation",
+      "description": "Process personal data only for specified, clear, and lawful purposes",
+      "category": "Data Processing",
+      "section": "Section 4",
+      "subsections": ["4(1)", "4(2)"],
+      "priority": "high",
+      "compliance_deadline": "immediate",
+      "related_articles": ["Section 5", "Section 6"]
+    },
+    {
+      "id": "obligation_3",
+      "type": "obligation",
+      "label": "Data Minimization",
+      "description": "Collect and process only personal data that is necessary and adequate for specified purposes",
+      "category": "Data Processing",
+      "section": "Section 4",
+      "subsections": ["4(3)"],
+      "priority": "high",
+      "compliance_deadline": "immediate",
+      "related_articles": ["Section 5"]
+    },
+    {
+      "id": "obligation_4",
+      "type": "obligation",
+      "label": "Right to Correction",
+      "description": "Enable data principals to correct inaccurate or incomplete personal data",
+      "category": "Data Principal Rights",
+      "section": "Section 11",
+      "subsections": ["11(1)", "11(2)"],
+      "priority": "high",
+      "compliance_deadline": "30 days",
+      "related_articles": ["Section 12", "Section 13"]
+    },
+    {
+      "id": "obligation_5",
+      "type": "obligation",
+      "label": "Right to Erasure",
+      "description": "Enable data principals to restrict or prevent processing of personal data in specified circumstances",
+      "category": "Data Principal Rights",
+      "section": "Section 12",
+      "subsections": ["12(1)", "12(2)"],
+      "priority": "high",
+      "compliance_deadline": "30 days",
+      "related_articles": ["Section 11", "Section 13"]
+    },
+    {
+      "id": "obligation_6",
+      "type": "obligation",
+      "label": "Grievance Redressal",
+      "description": "Establish a grievance redressal mechanism with designated officers for addressing data principal complaints",
+      "category": "Compliance Management",
+      "section": "Section 13",
+      "subsections": ["13(1)", "13(2)"],
+      "priority": "high",
+      "compliance_deadline": "60 days",
+      "related_articles": ["Section 14", "Section 15"]
+    },
+    {
+      "id": "obligation_7",
+      "type": "obligation",
+      "label": "Security Safeguards",
+      "description": "Implement appropriate security safeguards to prevent unauthorized access, processing, or disclosure of personal data",
+      "category": "Security",
+      "section": "Section 14",
+      "subsections": ["14(1)", "14(2)"],
+      "priority": "critical",
+      "compliance_deadline": "immediate",
+      "related_articles": ["Section 15", "Section 16"]
+    },
+    {
+      "id": "obligation_8",
+      "type": "obligation",
+      "label": "Data Protection Officer",
+      "description": "Appoint a Data Protection Officer for organizations processing sensitive personal data or above threshold limits",
+      "category": "Compliance Management",
+      "section": "Section 15",
+      "subsections": ["15(1)", "15(2)"],
+      "priority": "high",
+      "compliance_deadline": "90 days",
+      "related_articles": ["Section 16", "Section 13"]
+    },
+    {
+      "id": "obligation_9",
+      "type": "obligation",
+      "label": "Children's Data Protection",
+      "description": "Implement special protections for children's personal data including parental consent requirements",
+      "category": "Special Category Protection",
+      "section": "Section 9",
+      "subsections": ["9(1)", "9(2)", "9(3)"],
+      "priority": "high",
+      "compliance_deadline": "60 days",
+      "related_articles": ["Section 6", "Section 4"]
+    },
+    {
+      "id": "obligation_10",
+      "type": "obligation",
+      "label": "Significant Data Fiduciary Requirements",
+      "description": "Comply with additional obligations for entities designated as Significant Data Fiduciaries",
+      "category": "Special Category Protection",
+      "section": "Section 10",
+      "subsections": ["10(1)", "10(2)", "10(3)"],
+      "priority": "high",
+      "compliance_deadline": "120 days",
+      "related_articles": ["Section 15", "Section 16"]
+    }
+  ],
+  "evidence_types": [
+    {
+      "id": "evidence_1",
+      "type": "evidence",
+      "label": "Consent Records",
+      "description": "Documentation of consent obtained from data principals",
+      "obligation_id": "obligation_1",
+      "required_for": ["Consent for Processing"],
+      "verification_method": "Document Review"
+    },
+    {
+      "id": "evidence_2",
+      "type": "evidence",
+      "label": "Purpose Specification Documentation",
+      "description": "Documentation specifying clear and lawful purposes for data processing",
+      "obligation_id": "obligation_2",
+      "required_for": ["Purpose Limitation"],
+      "verification_method": "Document Review"
+    },
+    {
+      "id": "evidence_3",
+      "type": "evidence",
+      "label": "Data Minimization Assessment",
+      "description": "Assessment documenting that only necessary data is collected and processed",
+      "obligation_id": "obligation_3",
+      "required_for": ["Data Minimization"],
+      "verification_method": "Process Review"
+    },
+    {
+      "id": "evidence_4",
+      "type": "evidence",
+      "label": "Correction Mechanism Documentation",
+      "description": "Documentation of systems and processes for data correction",
+      "obligation_id": "obligation_4",
+      "required_for": ["Right to Correction"],
+      "verification_method": "System Review"
+    },
+    {
+      "id": "evidence_5",
+      "type": "evidence",
+      "label": "Erasure Mechanism Documentation",
+      "description": "Documentation of systems and processes for data erasure",
+      "obligation_id": "obligation_5",
+      "required_for": ["Right to Erasure"],
+      "verification_method": "System Review"
+    }
+  ],
+  "citations": [
+    {
+      "id": "citation_1",
+      "type": "citation",
+      "label": "DPDP Act Section 6",
+      "section": "Section 6",
+      "subsections": ["6(1)", "6(2)"],
+      "title": "Consent for Processing",
+      "content": "No personal data shall be processed without the consent of the data principal, except as may be prescribed for processing of personal data for specified purposes.",
+      "obligation_id": "obligation_1"
+    },
+    {
+      "id": "citation_2",
+      "type": "citation",
+      "label": "DPDP Act Section 4",
+      "section": "Section 4",
+      "subsections": ["4(1)", "4(2)", "4(3)"],
+      "title": "Processing of Personal Data",
+      "content": "Personal data may be processed only for specified, clear and lawful purposes and shall not be processed in a manner that is incompatible with the purposes for which the personal data was collected. Personal data shall be adequate, relevant and limited to what is necessary in relation to the purposes for which it is processed.",
+      "obligation_id": "obligation_2"
+    },
+    {
+      "id": "citation_3",
+      "type": "citation",
+      "label": "DPDP Act Section 11",
+      "section": "Section 11",
+      "subsections": ["11(1)", "11(2)"],
+      "title": "Right to Correction and Update",
+      "content": "The data principal may intimate the data fiduciary of any inaccuracy in the personal data or requirement for updating or completing the personal data and the data fiduciary shall correct or update or complete the personal data.",
+      "obligation_id": "obligation_4"
+    },
+    {
+      "id": "citation_4",
+      "type": "citation",
+      "label": "DPDP Act Section 12",
+      "section": "Section 12",
+      "subsections": ["12(1)", "12(2)"],
+      "title": "Right to Restrict Processing",
+      "content": "The data principal may restrict or prevent continuing disclosure of personal data by the data fiduciary where such disclosure has been made to third parties.",
+      "obligation_id": "obligation_5"
+    },
+    {
+      "id": "citation_5",
+      "type": "citation",
+      "label": "DPDP Act Section 13",
+      "section": "Section 13",
+      "subsections": ["13(1)", "13(2)"],
+      "title": "Grievance Redressal",
+      "content": "Every data fiduciary or data processor shall designate such number of officers not below the rank of Joint Secretary for grievance redressal. The details of such officers shall be published on its website or mobile application.",
+      "obligation_id": "obligation_6"
+    }
+  ]
+}

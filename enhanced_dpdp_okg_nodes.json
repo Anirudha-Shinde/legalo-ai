@@ -1,0 +1,914 @@
+[
+  {
+    "node_id": "OBL:DPDP-001",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-001",
+    "title": "Confirm the organization is a Data Fiduciary",
+    "category": "Applicability",
+    "risk_level": "medium",
+    "applies_if": "organization determines purpose/means of processing personal data",
+    "audit_pack_section": "1. Governance & Applicability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-002",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-002",
+    "title": "Create Data Inventory & Processing Register",
+    "category": "Data Mapping",
+    "risk_level": "high",
+    "applies_if": "any personal data processed",
+    "audit_pack_section": "2. Data Inventory & Mapping",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-003",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-003",
+    "title": "Document purpose for each data category and processing activity",
+    "category": "Data Mapping",
+    "risk_level": "high",
+    "applies_if": "any personal data processed",
+    "audit_pack_section": "2. Data Inventory & Mapping",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-049",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-049",
+    "title": "Verify processing is for lawful purpose and based on consent or legitimate uses",
+    "category": "Lawful Basis",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "4. Consent & Lawful Basis",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-050",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-050",
+    "title": "Provide notice before seeking consent with data purpose and rights information",
+    "category": "Consent",
+    "risk_level": "high",
+    "applies_if": "consent-based processing exists",
+    "audit_pack_section": "4. Consent & Lawful Basis",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-051",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-051",
+    "title": "Ensure consent is free, specific, informed, unconditional and unambiguous",
+    "category": "Consent",
+    "risk_level": "high",
+    "applies_if": "consent-based processing exists",
+    "audit_pack_section": "4. Consent & Lawful Basis",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-052",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-052",
+    "title": "Implement consent withdrawal mechanism as easy as giving consent",
+    "category": "Consent",
+    "risk_level": "high",
+    "applies_if": "consent-based processing exists",
+    "audit_pack_section": "4. Consent & Lawful Basis",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-053",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-053",
+    "title": "Enable consent management through Consent Managers if applicable",
+    "category": "Consent",
+    "risk_level": "medium",
+    "applies_if": "organization offers consent management services",
+    "audit_pack_section": "4. Consent & Lawful Basis",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-054",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-054",
+    "title": "Prove consent was obtained according to DPDP Act requirements",
+    "category": "Consent",
+    "risk_level": "high",
+    "applies_if": "consent-based processing exists",
+    "audit_pack_section": "4. Consent & Lawful Basis",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-055",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-055",
+    "title": "Process children's personal data only with verifiable parental consent",
+    "category": "Child Data",
+    "risk_level": "high",
+    "applies_if": "organization processes children's personal data",
+    "audit_pack_section": "3. Risk Classification",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-056",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-056",
+    "title": "Avoid processing children's data that may cause detrimental effects",
+    "category": "Child Data",
+    "risk_level": "high",
+    "applies_if": "organization processes children's personal data",
+    "audit_pack_section": "3. Risk Classification",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-057",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-057",
+    "title": "Prohibit tracking, behavioral monitoring, and targeted advertising for children",
+    "category": "Child Data",
+    "risk_level": "high",
+    "applies_if": "organization processes children's personal data",
+    "audit_pack_section": "3. Risk Classification",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-058",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-058",
+    "title": "Appoint Data Protection Officer if designated as Significant Data Fiduciary",
+    "category": "Governance",
+    "risk_level": "high",
+    "applies_if": "organization designated as Significant Data Fiduciary",
+    "audit_pack_section": "11. Governance & Accountability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-059",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-059",
+    "title": "Appoint independent data auditor for Significant Data Fiduciary",
+    "category": "Governance",
+    "risk_level": "high",
+    "applies_if": "organization designated as Significant Data Fiduciary",
+    "audit_pack_section": "11. Governance & Accountability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-060",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-060",
+    "title": "Conduct Data Protection Impact Assessments for Significant Data Fiduciary",
+    "category": "Governance",
+    "risk_level": "high",
+    "applies_if": "organization designated as Significant Data Fiduciary",
+    "audit_pack_section": "11. Governance & Accountability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-061",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-061",
+    "title": "Ensure data accuracy, completeness, and consistency for decisions affecting Data Principal",
+    "category": "Data Quality",
+    "risk_level": "high",
+    "applies_if": "personal data used for decision-making affecting individuals",
+    "audit_pack_section": "2. Data Inventory & Mapping",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-062",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-062",
+    "title": "Implement appropriate technical and organizational measures for DPDP compliance",
+    "category": "Governance",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "11. Governance & Accountability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-063",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-063",
+    "title": "Engage Data Processors only under valid contract with compliance safeguards",
+    "category": "Vendor Management",
+    "risk_level": "high",
+    "applies_if": "organization uses Data Processors",
+    "audit_pack_section": "9. Vendor & Cross-Border Controls",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-064",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-064",
+    "title": "Protect personal data with reasonable security safeguards against breaches",
+    "category": "Security",
+    "risk_level": "high",
+    "applies_if": "personal data processed",
+    "audit_pack_section": "7. Security & Safeguards",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-065",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-065",
+    "title": "Notify Data Protection Board and affected Data Principals of personal data breaches",
+    "category": "Breach",
+    "risk_level": "high",
+    "applies_if": "personal data breach occurs",
+    "audit_pack_section": "8. Breach Management",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-066",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-066",
+    "title": "Erase personal data when consent withdrawn or purpose no longer served",
+    "category": "Retention",
+    "risk_level": "high",
+    "applies_if": "personal data stored",
+    "audit_pack_section": "10. Retention & Deletion",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-067",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-067",
+    "title": "Cause Data Processors to erase personal data when required",
+    "category": "Retention",
+    "risk_level": "high",
+    "applies_if": "organization uses Data Processors",
+    "audit_pack_section": "10. Retention & Deletion",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-068",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-068",
+    "title": "Publish contact information for Data Protection Officer or responsible person",
+    "category": "Transparency",
+    "risk_level": "medium",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "5. Transparency & Notices",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-069",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-069",
+    "title": "Establish effective mechanism to redress Data Principal grievances",
+    "category": "Governance",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "11. Governance & Accountability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-070",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-070",
+    "title": "Provide Data Principal with summary of processed personal data upon request",
+    "category": "Rights",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "6. Rights Management",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-071",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-071",
+    "title": "Provide Data Principal with identities of entities with whom data was shared",
+    "category": "Rights",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "6. Rights Management",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-072",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-072",
+    "title": "Enable Data Principal to correct, complete, update personal data",
+    "category": "Rights",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "6. Rights Management",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-073",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-073",
+    "title": "Enable Data Principal to request erasure of personal data when appropriate",
+    "category": "Rights",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "6. Rights Management",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-074",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-074",
+    "title": "Allow Data Principal to nominate representative for posthumous/major rights",
+    "category": "Rights",
+    "risk_level": "medium",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "6. Rights Management",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-075",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-075",
+    "title": "Comply with obligations when transferring data outside India if restricted",
+    "category": "Cross-border",
+    "risk_level": "high",
+    "applies_if": "data transferred outside India",
+    "audit_pack_section": "9. Vendor & Cross-Border Controls",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "OBL:DPDP-076",
+    "node_type": "OBLIGATION",
+    "key": "DPDP-076",
+    "title": "Maintain records proving compliance with DPDP Act obligations",
+    "category": "Governance",
+    "risk_level": "high",
+    "applies_if": "any personal data processing exists",
+    "audit_pack_section": "11. Governance & Accountability",
+    "version": "1.0",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "node_id": "EVD:EV-01",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-01",
+    "title": "Data Inventory & Processing Register",
+    "format": "Spreadsheet",
+    "description": "Inventory of personal data categories, sources, storage, sharing, and processing activities.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-02",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-02",
+    "title": "Purpose & Lawful Basis Matrix",
+    "format": "Spreadsheet",
+    "description": "Mapping of each processing activity to purpose and lawful basis (consent/legitimate uses etc.).",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-03",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-03",
+    "title": "Consent Notice (Short)",
+    "format": "Doc",
+    "description": "Short / layered consent notice text shown to users at collection.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-04",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-04",
+    "title": "Privacy Policy (Full)",
+    "format": "URL/PDF",
+    "description": "Published privacy policy including DPDP-required disclosures, grievance mechanism, vendor categories, retention, rights.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-05",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-05",
+    "title": "Consent Logs Export",
+    "format": "CSV",
+    "description": "Export of consent logs with timestamp, purpose, scope, and user identifier (where applicable).",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-06",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-06",
+    "title": "Rights Request SOP + Templates",
+    "format": "Doc/PDF",
+    "description": "SOP for receiving/validating/fulfilling rights requests + response templates and forms.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-07",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-07",
+    "title": "Data Retention Policy + Schedule",
+    "format": "Doc",
+    "description": "Retention policy and schedule per data category, purpose, and legal requirements.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-08",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-08",
+    "title": "Deletion Workflow Logs",
+    "format": "CSV/Screens",
+    "description": "Evidence of deletion / erasure workflows and logs demonstrating execution and traceability.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-09",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-09",
+    "title": "Vendor Register",
+    "format": "Spreadsheet",
+    "description": "Register of processors/sub-processors, processing scope, locations, and sharing details.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-10",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-10",
+    "title": "DPA Template + Signed Samples",
+    "format": "PDF",
+    "description": "Data Processing Agreement template and executed samples with key DPDP clauses.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-11",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-11",
+    "title": "Security Safeguards Policy + RBAC Proof",
+    "format": "PDF/Export",
+    "description": "Security policy, controls checklist, RBAC matrix, IAM export, and access review logs.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-12",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-12",
+    "title": "Incident Response Plan + Breach Templates",
+    "format": "PDF/Doc",
+    "description": "Incident response plan, escalation matrix, and breach notification templates for DPB/users.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-13",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-13",
+    "title": "Children's Data Processing Safeguards",
+    "format": "PDF",
+    "description": "Documentation of safeguards implemented for processing children's personal data.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-14",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-14",
+    "title": "Parental Consent Verification Process",
+    "format": "PDF",
+    "description": "Process documentation for verifying parental consent for children's data processing.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-15",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-15",
+    "title": "Significant Data Fiduciary Compliance Pack",
+    "format": "PDF",
+    "description": "Complete compliance documentation for Significant Data Fiduciary obligations.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-16",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-16",
+    "title": "Data Protection Impact Assessment Report",
+    "format": "PDF",
+    "description": "Report from required DPIA for Significant Data Fiduciaries or high-risk processing.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-17",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-17",
+    "title": "Data Accuracy Verification Records",
+    "format": "Log/Report",
+    "description": "Records showing how data accuracy, completeness, and consistency are maintained.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-18",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-18",
+    "title": "Breach Notification Records",
+    "format": "Log",
+    "description": "Records of all breach notifications sent to DPB and affected Data Principals.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-19",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-19",
+    "title": "Grievance Redressal Mechanism Documentation",
+    "format": "PDF",
+    "description": "Documentation of the grievance redressal mechanism and its operation.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "EVD:EV-20",
+    "node_type": "EVIDENCE_TYPE",
+    "key": "EV-20",
+    "title": "DPO Contact Information Publication",
+    "format": "Webpage/Document",
+    "description": "Published contact information for the Data Protection Officer or responsible person.",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-001",
+    "node_type": "CITATION",
+    "key": "DPDP-001",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 2(i) - Definition of Data Fiduciary",
+    "note": "Person who determines purpose and means of processing personal data",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-002",
+    "node_type": "CITATION",
+    "key": "DPDP-002",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8 - General obligations of Data Fiduciary",
+    "note": "Accountability for compliance and processor oversight",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-003",
+    "node_type": "CITATION",
+    "key": "DPDP-003",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 5 - Notice requirements",
+    "note": "Notice must accompany or precede consent request",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-004",
+    "node_type": "CITATION",
+    "key": "DPDP-004",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 9 - Processing of children's personal data",
+    "note": "Requires verifiable parental consent and prohibits detrimental processing",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-005",
+    "node_type": "CITATION",
+    "key": "DPDP-005",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 4 - Grounds for processing personal data",
+    "note": "Processing allowed only with consent or legitimate uses",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-006",
+    "node_type": "CITATION",
+    "key": "DPDP-006",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 7 - Certain legitimate uses",
+    "note": "Specific circumstances where consent is not required",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-007",
+    "node_type": "CITATION",
+    "key": "DPDP-007",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 6 - Consent requirements",
+    "note": "Consent must be free, specific, informed, unconditional and unambiguous",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-008",
+    "node_type": "CITATION",
+    "key": "DPDP-008",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 6(4) - Consent withdrawal",
+    "note": "Right to withdraw consent with comparable ease",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-009",
+    "node_type": "CITATION",
+    "key": "DPDP-009",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 6(10) - Burden of proof for consent",
+    "note": "Data Fiduciary must prove consent was obtained properly",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-010",
+    "node_type": "CITATION",
+    "key": "DPDP-010",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(2) - Data Processing Agreements",
+    "note": "Valid contract required when engaging Data Processors",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-011",
+    "node_type": "CITATION",
+    "key": "DPDP-011",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(5) - Security safeguards",
+    "note": "Reasonable security safeguards to prevent personal data breach",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-012",
+    "node_type": "CITATION",
+    "key": "DPDP-012",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(6) - Personal data breach notification",
+    "note": "Intimation to Board and affected Data Principal required",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-013",
+    "node_type": "CITATION",
+    "key": "DPDP-013",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(7) - Data retention and erasure",
+    "note": "Erase when purpose no longer served or consent withdrawn",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-014",
+    "node_type": "CITATION",
+    "key": "DPDP-014",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(9) - DPO contact publication",
+    "note": "Business contact information of DPO must be published",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-015",
+    "node_type": "CITATION",
+    "key": "DPDP-015",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(10) - Grievance redressal mechanism",
+    "note": "Effective mechanism to redress Data Principal grievances",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-016",
+    "node_type": "CITATION",
+    "key": "DPDP-016",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 11 - Right to access information",
+    "note": "Data Principal can request summary of processed data",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-017",
+    "node_type": "CITATION",
+    "key": "DPDP-017",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 12 - Right to correction and erasure",
+    "note": "Data Principal can request correction, completion, update, and erasure",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-018",
+    "node_type": "CITATION",
+    "key": "DPDP-018",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 13 - Right to grievance redressal",
+    "note": "Readily available means of grievance redressal",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-019",
+    "node_type": "CITATION",
+    "key": "DPDP-019",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 14 - Right to nominate",
+    "note": "Nominate representative for posthumous/major rights",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-020",
+    "node_type": "CITATION",
+    "key": "DPDP-020",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 16 - Transfer restriction",
+    "note": "Central Government may restrict transfer to specific countries",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-021",
+    "node_type": "CITATION",
+    "key": "DPDP-021",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 10 - Significant Data Fiduciary obligations",
+    "note": "Special obligations for notified Significant Data Fiduciaries",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-022",
+    "node_type": "CITATION",
+    "key": "DPDP-022",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(3) - Data quality obligations",
+    "note": "Ensure completeness, accuracy and consistency of data",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-023",
+    "node_type": "CITATION",
+    "key": "DPDP-023",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(7)(b) - Processor data erasure",
+    "note": "Cause Data Processors to erase personal data when required",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-024",
+    "node_type": "CITATION",
+    "key": "DPDP-024",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 6(7)-(9) - Consent Manager provisions",
+    "note": "Registration and operation of Consent Managers",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-025",
+    "node_type": "CITATION",
+    "key": "DPDP-025",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 9(4)-(5) - Exemption and age limits for children",
+    "note": "Possible exemptions and age-based notifications",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-026",
+    "node_type": "CITATION",
+    "key": "DPDP-026",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(7) - Retention requirements",
+    "note": "Erase when purpose served or legal requirement no longer applies",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-027",
+    "node_type": "CITATION",
+    "key": "DPDP-027",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(4) - Technical and organizational measures",
+    "note": "Implement appropriate measures for effective observance",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-028",
+    "node_type": "CITATION",
+    "key": "DPDP-028",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 15 - Duties of Data Principal",
+    "note": "Responsibilities of Data Principal in exercising rights",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-029",
+    "node_type": "CITATION",
+    "key": "DPDP-029",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(2) - Processor contract obligations",
+    "note": "Valid contract required for Data Processor engagement",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-030",
+    "node_type": "CITATION",
+    "key": "DPDP-030",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 10(2)(c) - Other measures for Significant Data Fiduciary",
+    "note": "Periodic audit and other compliance measures",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-031",
+    "node_type": "CITATION",
+    "key": "DPDP-031",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 10(2)(a) - DPO appointment",
+    "note": "Appointment of Data Protection Officer requirements",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-032",
+    "node_type": "CITATION",
+    "key": "DPDP-032",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 10(2)(b) - Independent data auditor",
+    "note": "Appointment of independent data auditor",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-033",
+    "node_type": "CITATION",
+    "key": "DPDP-033",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 10(2)(c)(i) - Data Protection Impact Assessment",
+    "note": "Periodic DPIA requirements for Significant Data Fiduciary",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-034",
+    "node_type": "CITATION",
+    "key": "DPDP-034",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 9(1) - Verifiable parental consent",
+    "note": "Verification requirements for consent from parents of children",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-035",
+    "node_type": "CITATION",
+    "key": "DPDP-035",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 9(2) - Prohibition on detrimental processing",
+    "note": "Prohibition on processing likely to cause detrimental effect on child",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-036",
+    "node_type": "CITATION",
+    "key": "DPDP-036",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 9(3) - Prohibition on tracking and advertising",
+    "note": "Prohibition on tracking, monitoring and targeted advertising for children",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-037",
+    "node_type": "CITATION",
+    "key": "DPDP-037",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 10 - Notification of Significant Data Fiduciary",
+    "note": "Criteria for designation as Significant Data Fiduciary",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-038",
+    "node_type": "CITATION",
+    "key": "DPDP-038",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(1) - Responsibility for processor compliance",
+    "note": "Data Fiduciary responsible for processor compliance",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-039",
+    "node_type": "CITATION",
+    "key": "DPDP-039",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(6) - Form and manner of breach intimation",
+    "note": "Prescribed form and manner for breach notification",
+    "version": "1.0"
+  },
+  {
+    "node_id": "CIT:DPDP-040",
+    "node_type": "CITATION",
+    "key": "DPDP-040",
+    "source": "DPDP Act 2023",
+    "statute_reference": "Section 8(10) - Response time for grievances",
+    "note": "Prescribed timeframes for responding to grievances",
+    "version": "1.0"
+  }
+]
