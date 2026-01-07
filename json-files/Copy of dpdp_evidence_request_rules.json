@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "evidence_required_gate": true,
+  "rules": [
+    {
+      "rule_id": "EVG-01",
+      "when": "task_complete_attempted",
+      "then": "block_if_missing_evidence"
+    },
+    {
+      "rule_id": "EVG-02",
+      "when": "approval_requested",
+      "then": "require_evidence_links"
+    },
+    {
+      "rule_id": "EVG-03",
+      "when": "audit_pack_export",
+      "then": "fail_if_any_p1_missing_evidence"
+    }
+  ]
+}

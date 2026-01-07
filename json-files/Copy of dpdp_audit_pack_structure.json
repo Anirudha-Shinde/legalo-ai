@@ -1,0 +1,176 @@
+{
+  "pack_id": "DPDP-AUDIT-PACK-V1",
+  "title": "DPDP Compliance Audit Pack",
+  "version": "1.0",
+  "generated_on": "{{generated_on}}",
+  "company": "{{company_name}}",
+  "sections": [
+    {
+      "section_id": "S1",
+      "title": "Governance & Applicability",
+      "description": "Fiduciary classification, privacy lead appointment, applicability summary.",
+      "evidence_codes": [
+        "EV-01"
+      ],
+      "includes": [
+        "DPDP-001",
+        "DPDP-032"
+      ]
+    },
+    {
+      "section_id": "S2",
+      "title": "Data Inventory & Mapping",
+      "description": "Data inventory, processing register, purpose/lawful basis mapping, risk classification.",
+      "evidence_codes": [
+        "EV-01",
+        "EV-02"
+      ],
+      "includes": [
+        "DPDP-002",
+        "DPDP-003",
+        "DPDP-004",
+        "DPDP-005",
+        "DPDP-036"
+      ]
+    },
+    {
+      "section_id": "S3",
+      "title": "Consent & Lawful Basis",
+      "description": "Consent notice, UX proof, withdrawal, logs, legitimate uses documentation.",
+      "evidence_codes": [
+        "EV-02",
+        "EV-03",
+        "EV-05",
+        "EV-06",
+        "EV-08"
+      ],
+      "includes": [
+        "DPDP-006",
+        "DPDP-007",
+        "DPDP-008",
+        "DPDP-009",
+        "DPDP-010",
+        "DPDP-037",
+        "DPDP-038"
+      ]
+    },
+    {
+      "section_id": "S4",
+      "title": "Transparency & Privacy Notice",
+      "description": "Privacy policy disclosures, grievance mechanism, retention criteria, versioning.",
+      "evidence_codes": [
+        "EV-04",
+        "EV-07",
+        "EV-06"
+      ],
+      "includes": [
+        "DPDP-011",
+        "DPDP-012",
+        "DPDP-013",
+        "DPDP-014",
+        "DPDP-039",
+        "DPDP-040",
+        "DPDP-047"
+      ]
+    },
+    {
+      "section_id": "S5",
+      "title": "Rights Management",
+      "description": "Rights channel, identity verification, DSAR workflows, tracking, templates.",
+      "evidence_codes": [
+        "EV-06",
+        "EV-08"
+      ],
+      "includes": [
+        "DPDP-015",
+        "DPDP-016",
+        "DPDP-017",
+        "DPDP-018",
+        "DPDP-019",
+        "DPDP-020",
+        "DPDP-041",
+        "DPDP-042"
+      ]
+    },
+    {
+      "section_id": "S6",
+      "title": "Security & Safeguards",
+      "description": "Security controls, RBAC proof, encryption, access reviews.",
+      "evidence_codes": [
+        "EV-11"
+      ],
+      "includes": [
+        "DPDP-021",
+        "DPDP-022",
+        "DPDP-043",
+        "DPDP-044",
+        "DPDP-045"
+      ]
+    },
+    {
+      "section_id": "S7",
+      "title": "Vendor & Cross-Border Controls",
+      "description": "Vendor register, DPAs, security assessment, cross-border assessment, sub-processor controls.",
+      "evidence_codes": [
+        "EV-09",
+        "EV-10",
+        "EV-11",
+        "EV-08"
+      ],
+      "includes": [
+        "DPDP-025",
+        "DPDP-029",
+        "DPDP-030",
+        "DPDP-031",
+        "DPDP-046",
+        "DPDP-047"
+      ]
+    },
+    {
+      "section_id": "S8",
+      "title": "Incident & Breach Management",
+      "description": "Incident response plan, breach templates, simulations.",
+      "evidence_codes": [
+        "EV-12"
+      ],
+      "includes": [
+        "DPDP-023",
+        "DPDP-024",
+        "DPDP-050"
+      ]
+    },
+    {
+      "section_id": "S9",
+      "title": "Retention & Deletion",
+      "description": "Retention schedule, deletion workflows and logs.",
+      "evidence_codes": [
+        "EV-07",
+        "EV-08"
+      ],
+      "includes": [
+        "DPDP-026",
+        "DPDP-027"
+      ]
+    },
+    {
+      "section_id": "S10",
+      "title": "Training & Review",
+      "description": "Training proof, quarterly review, compliance reporting.",
+      "evidence_codes": [],
+      "includes": [
+        "DPDP-034",
+        "DPDP-035",
+        "DPDP-049"
+      ]
+    },
+    {
+      "section_id": "APP",
+      "title": "Appendix \u2014 Audit Trail",
+      "description": "Task completion logs, approvals, evidence upload history, exceptions, citations used.",
+      "evidence_codes": [],
+      "includes": [
+        "DPDP-048"
+      ]
+    }
+  ]
+}

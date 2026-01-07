@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "timezone": "Asia/Kolkata",
+  "default_task_sla_days": {
+    "policy": 14,
+    "documentation": 10,
+    "process": 10,
+    "technical": 21,
+    "contract": 14
+  },
+  "priority_overrides": {
+    "P1": {
+      "sla_days": 10,
+      "reminders": [
+        10,
+        5,
+        2,
+        1
+      ],
+      "escalate_after_days_overdue": 3
+    },
+    "P2": {
+      "sla_days": 14,
+      "reminders": [
+        14,
+        7,
+        3,
+        1
+      ],
+      "escalate_after_days_overdue": 5
+    },
+    "P3": {
+      "sla_days": 21,
+      "reminders": [
+        21,
+        14,
+        7,
+        3
+      ],
+      "escalate_after_days_overdue": 7
+    }
+  },
+  "reminder_channels": [
+    "email",
+    "in_app"
+  ],
+  "escalation_policy": {
+    "level_1": {
+      "after_overdue_days": 3,
+      "notify_roles": [
+        "Compliance Lead",
+        "GC"
+      ]
+    },
+    "level_2": {
+      "after_overdue_days": 7,
+      "notify_roles": [
+        "COO",
+        "CTO",
+        "GC"
+      ]
+    }
+  },
+  "approval_reminders": {
+    "reminders": [
+      2,
+      1
+    ],
+    "escalate_after_days_overdue": 2
+  }
+}

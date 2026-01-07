@@ -1,0 +1,109 @@
+{
+  "version": "1.0",
+  "states": [
+    {
+      "state": "NOT_STARTED",
+      "label": "Not Started",
+      "is_terminal": false
+    },
+    {
+      "state": "IN_PROGRESS",
+      "label": "In Progress",
+      "is_terminal": false
+    },
+    {
+      "state": "EVIDENCE_UPLOADED",
+      "label": "Evidence Uploaded",
+      "is_terminal": false
+    },
+    {
+      "state": "APPROVAL_PENDING",
+      "label": "Approval Pending",
+      "is_terminal": false
+    },
+    {
+      "state": "APPROVED",
+      "label": "Approved",
+      "is_terminal": false
+    },
+    {
+      "state": "EXPORT_READY",
+      "label": "Export Ready",
+      "is_terminal": false
+    },
+    {
+      "state": "EXCEPTION_GRANTED",
+      "label": "Exception Granted",
+      "is_terminal": false
+    },
+    {
+      "state": "CLOSED",
+      "label": "Closed",
+      "is_terminal": true
+    }
+  ],
+  "transitions": [
+    {
+      "from": "NOT_STARTED",
+      "to": "IN_PROGRESS",
+      "trigger": "start_task"
+    },
+    {
+      "from": "IN_PROGRESS",
+      "to": "EVIDENCE_UPLOADED",
+      "trigger": "upload_evidence"
+    },
+    {
+      "from": "EVIDENCE_UPLOADED",
+      "to": "APPROVAL_PENDING",
+      "trigger": "request_approval"
+    },
+    {
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "trigger": "approve"
+    },
+    {
+      "from": "APPROVAL_PENDING",
+      "to": "IN_PROGRESS",
+      "trigger": "request_changes"
+    },
+    {
+      "from": "APPROVED",
+      "to": "EXPORT_READY",
+      "trigger": "mark_export_ready"
+    },
+    {
+      "from": "EXPORT_READY",
+      "to": "CLOSED",
+      "trigger": "close_task"
+    },
+    {
+      "from": "IN_PROGRESS",
+      "to": "EXCEPTION_GRANTED",
+      "trigger": "grant_exception"
+    },
+    {
+      "from": "EXCEPTION_GRANTED",
+      "to": "CLOSED",
+      "trigger": "close_with_exception"
+    }
+  ],
+  "gates": [
+    {
+      "gate_id": "GATE-EV-REQ",
+      "when": "upload_evidence",
+      "rule": "at_least_one_evidence_linked"
+    },
+    {
+      "gate_id": "GATE-APR-EV",
+      "when": "request_approval",
+      "rule": "all_required_evidence_linked"
+    },
+    {
+      "gate_id": "GATE-EXP-P1",
+      "when": "audit_pack_export",
+      "rule": "no_P1_tasks_missing_evidence"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "version": "1.0",
+  "policy_name": "Zero-Hallucination Citation Enforcement",
+  "principles": [
+    "All compliance answers must be grounded in OKG citations and/or evidence artifacts.",
+    "LLM must refuse to answer if no eligible citations are retrieved.",
+    "LLM must reference citation node_ids (CIT:DPDP-xxx) and evidence object ids where applicable.",
+    "Validator must verify citation ids exist and match retrieved sources.",
+    "Audit pack export must fail if any P1 obligations lack required evidence and citations."
+  ],
+  "llm_output_contract": {
+    "required_fields": [
+      "answer_text",
+      "citations",
+      "evidence_links",
+      "confidence",
+      "limitations"
+    ],
+    "citations_schema": {
+      "type": "array",
+      "items": {
+        "citation_node_id": "string (e.g., CIT:DPDP-023)",
+        "statute_reference": "string",
+        "quote_or_supporting_excerpt": "string (<= 25 words)",
+        "relevance": "string"
+      },
+      "min_items": 1
+    },
+    "evidence_links_schema": {
+      "type": "array",
+      "items": {
+        "evidence_object_id": "string",
+        "evidence_code": "string (EV-xx)",
+        "obligation_id": "string (DPDP-xxx)",
+        "description": "string"
+      },
+      "min_items": 0
+    },
+    "confidence_levels": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "retrieval_requirements": {
+    "min_citations_per_answer": 1,
+    "min_sources": 1,
+    "eligible_sources": [
+      "OKG_CITATIONS",
+      "STATUTE_TEXT",
+      "EVIDENCE_VAULT_OBJECTS",
+      "APPROVED_TEMPLATES"
+    ],
+    "ranking_rules": [
+      "Prefer exact statute references over summaries.",
+      "Prefer newest version of obligation/citation nodes.",
+      "Prefer evidence artifacts approved within last 12 months."
+    ]
+  },
+  "validator_rules": [
+    {
+      "rule_id": "VAL-CIT-01",
+      "name": "Citation required",
+      "when": "llm_response_generated",
+      "check": "citations.length >= 1",
+      "on_fail": "REFUSE_WITH_MESSAGE",
+      "message": "I can\u2019t answer reliably without citations from the Legal Truth Store."
+    },
+    {
+      "rule_id": "VAL-CIT-02",
+      "name": "Citation IDs must exist",
+      "when": "llm_response_generated",
+      "check": "all citations.citation_node_id exist in okg_nodes where node_type=CITATION",
+      "on_fail": "REFUSE_WITH_MESSAGE",
+      "message": "Some citations could not be validated. Please try again."
+    },
+    {
+      "rule_id": "VAL-CIT-03",
+      "name": "Citations must match retrieved context",
+      "when": "llm_response_generated",
+      "check": "citation_node_id must be present in retrieval_context.citation_node_ids",
+      "on_fail": "RETRY_WITH_STRICTER_RETRIEVAL",
+      "message": "Citations do not match retrieved sources. Retrying with stricter retrieval."
+    },
+    {
+      "rule_id": "VAL-EV-01",
+      "name": "Evidence required for compliance determination (optional gate)",
+      "when": "compliance_status_or_audit_pack",
+      "check": "for each referenced obligation_id with risk_level=high, required evidence present unless exception granted",
+      "on_fail": "BLOCK_AND_REPORT_GAPS",
+      "message": "Audit pack blocked: required evidence missing for critical obligations."
+    },
+    {
+      "rule_id": "VAL-QUO-01",
+      "name": "Limit quotes",
+      "when": "llm_response_generated",
+      "check": "each quote_or_supporting_excerpt <= 25 words",
+      "on_fail": "TRUNCATE_AND_CONTINUE",
+      "message": "Quote truncated to comply with policy."
+    }
+  ],
+  "refusal_templates": [
+    {
+      "refusal_id": "REF-01",
+      "trigger": "no_citations_retrieved",
+      "text": "I can\u2019t answer this without sources from the Legal Truth Store. Please upload evidence or select an obligation."
+    },
+    {
+      "refusal_id": "REF-02",
+      "trigger": "citation_validation_failed",
+      "text": "I couldn\u2019t validate one or more citations. Please retry or contact the compliance owner to update citations."
+    }
+  ],
+  "audit_pack_gates": [
+    {
+      "gate_id": "AP-GATE-01",
+      "description": "Block export if any P1 task missing evidence",
+      "check": "no P1 obligations missing required evidence",
+      "severity": "block"
+    },
+    {
+      "gate_id": "AP-GATE-02",
+      "description": "Block export if any P1 obligation lacks citations",
+      "check": "no P1 obligations missing citation nodes",
+      "severity": "block"
+    }
+  ]
+}
